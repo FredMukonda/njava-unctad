@@ -1,0 +1,9 @@
+Package: unctad
+Version: 1.0.0
+Title: UNCTAD data: trade, investment, tariffs, commodity prices and any UNCTADstat dataset
+Description: Reads the UNCTADstat Data Centre of UN Trade and Development (free, no key) into tables. Ready-made indicators by name (exports, terms of trade, foreign direct investment, tariffs, productive capacities and more) for all countries and regions, main trading partners and products, bilateral trade, commodity prices, and a search and query for every other UNCTADstat dataset.
+Author: NJava project
+NJava: >= 2.0.0
+Depends: 
+Main: njava.unctad.UNCTAD
+URL: https://github.com/FredMukonda/njava-unctad

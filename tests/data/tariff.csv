@@ -1,0 +1,11 @@
+Year,Market_Code,Market_Label,Origin_Code,Origin_Label,ProductCategory_Code,ProductCategory_Label,DutyType_Code,DutyType_Label,M4031_Value,M4031_Footnote_Text
+2020,894,"Zambia",0000,"World",03,"Ores and metals",1302,"Effectively applied rate",3.13782982671269,
+2020,894,"Zambia",0000,"World",05,"Chemical products",1302,"Effectively applied rate",3.33688785568347,
+2021,894,"Zambia",0000,"World",03,"Ores and metals",1302,"Effectively applied rate",0.89139948289973,
+2021,894,"Zambia",0000,"World",05,"Chemical products",1302,"Effectively applied rate",3.52608380908926,
+2022,894,"Zambia",0000,"World",03,"Ores and metals",1302,"Effectively applied rate",0.42534755079146,
+2022,894,"Zambia",0000,"World",05,"Chemical products",1302,"Effectively applied rate",2.85734061527981,
+2023,894,"Zambia",0000,"World",03,"Ores and metals",1302,"Effectively applied rate",0.80778212295879,
+2023,894,"Zambia",0000,"World",05,"Chemical products",1302,"Effectively applied rate",3.13480886385557,
+2024,894,"Zambia",0000,"World",03,"Ores and metals",1302,"Effectively applied rate",1.11288606151965,
+2024,894,"Zambia",0000,"World",05,"Chemical products",1302,"Effectively applied rate",2.76701692259411,

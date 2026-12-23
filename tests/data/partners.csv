@@ -1,0 +1,216 @@
+Year,Partner_Code,Partner_Label,M0100_Value,M0100_Footnote_Text,M5019_Value,M5019_Footnote_Text
+2024,0000,"World",11275829503,,100,
+2024,008,"Albania",133138,"Estimated",0.0011807379666797717,"Estimated"
+2024,012,"Algeria",983,"Estimated",8.717762180941695E-06,"Estimated"
+2024,016,"American Samoa",40508,"Estimated",0.0003592462974827937,"Estimated"
+2024,024,"Angola",11845457,"Estimated",0.10505175691818014,"Estimated"
+2024,028,"Antigua and Barbuda",747,"Estimated",6.6247897753443E-06,"Estimated"
+2024,031,"Azerbaijan",105,"Estimated",9.311953499479939E-07,"Estimated"
+2024,036,"Australia",1445101,"Estimated",0.012815917441954247,"Estimated"
+2024,040,"Austria",871641,"Estimated",0.007730171866895424,"Estimated"
+2024,044,"Bahamas",16912,"Estimated",0.00014998453103162355,"Estimated"
+2024,048,"Bahrain",1736103,"Estimated",0.01539667657743583,"Estimated"
+2024,050,"Bangladesh",1059560,"Estimated",0.009396736618960918,"Estimated"
+2024,051,"Armenia",263890,"Estimated",0.0023403156275978677,"Estimated"
+2024,052,"Barbados",146,"Estimated",1.2948049627848297E-06,"Estimated"
+2024,056,"Belgium",28890808,"Estimated",0.25621891491276483,"Estimated"
+2024,068,"Bolivia (Plurinational State of)",9195,"Estimated",8.15461070740172E-05,"Estimated"
+2024,070,"Bosnia and Herzegovina",2255,"Estimated",1.9998528706025965E-05,"Estimated"
+2024,072,"Botswana",116288672,"Estimated",1.0313092439812142,"Estimated"
+2024,076,"Brazil",731059,"Estimated",0.006483416584167911,"Estimated"
+2024,100,"Bulgaria",7712280,"Estimated",0.06839656450949443,"Estimated"
+2024,104,"Myanmar",521266,"Estimated",0.004622861669390391,"Estimated"
+2024,108,"Burundi",14697180,"Estimated",0.1303423397461777,"Estimated"
+2024,120,"Cameroon",362869,"Estimated",0.0032181135756217012,"Estimated"
+2024,124,"Canada",167253322,"Estimated",1.4832906258071858,"Estimated"
+2024,140,"Central African Republic",95263,"Estimated",0.0008448425011628167,"Estimated"
+2024,144,"Sri Lanka",894231,"Estimated",0.007930511895041377,"Estimated"
+2024,148,"Chad",5196,"Estimated",4.608086703171216E-05,"Estimated"
+2024,152,"Chile",123412,"Estimated",0.0010944826716931604,"Estimated"
+2024,156,"China",3813901233,"Estimated",33.82368660314782,"Estimated"
+2024,158,"China, Taiwan Province of",21289421,"Estimated",0.1888058079836683,"Estimated"
+2024,170,"Colombia",1093,"Estimated",9.6933001666015E-06,"Estimated"
+2024,178,"Congo",9776640,"Estimated",0.08670439720110053,"Estimated"
+2024,180,"Dem. Rep. of the Congo",960024120,"Estimated",8.513999965542048,"Estimated"
+2024,188,"Costa Rica",22928,"Estimated",0.00020333759032007241,"Estimated"
+2024,196,"Cyprus",18043,"Estimated",0.0001600148352296348,"Estimated"
+2024,203,"Czechia",238589,"Estimated",0.002115933022368971,"Estimated"
+2024,204,"Benin",1015,"Estimated",9.001555049497275E-06,"Estimated"
+2024,208,"Denmark",1079128,"Estimated",0.009570275958082656,"Estimated"
+2024,1560,"Developed economies: Asia and Oceania",25956754,,0.23019817737660944,
+2024,1460,"Developing economies: Asia and Oceania",5807678423,,51.505553728484756,
+2024,212,"Dominica",4215,"Estimated",3.7380841905055184E-05,"Estimated"
+2024,214,"Dominican Republic",103538,"Estimated",0.000918229563265861,"Estimated"
+2024,1600,"Developing economies excluding China",4528082292,,40.157420709450044,
+2024,1601,"Developing economies excluding LDCs",6959126018,,61.71719797774953,
+2024,218,"Ecuador",331798,"Estimated",0.002942559568781376,"Estimated"
+2024,1610,"LDCs (Least developed countries)",1382857507,,12.26390933484834,
+2024,1612,"LDCs: Asia",1581344,,0.014024192185411052,
+2024,222,"El Salvador",626,"Estimated",5.551697991118517E-06,"Estimated"
+2024,1620,"LLDCs (Landlocked developing countries)",668692899,,5.93032112468613,
+2024,226,"Equatorial Guinea",85379,"Estimated",0.0007571859788877122,"Estimated"
+2024,231,"Ethiopia",280023,"Estimated",0.002483391575985592,"Estimated"
+2024,232,"Eritrea",36861,"Estimated",0.00032690277899460006,"Estimated"
+2024,233,"Estonia",14534,"Estimated",0.0001288951734870871,"Estimated"
+2024,246,"Finland",31208112,"Estimated",0.2767699883338685,"Estimated"
+2024,250,"France",12755137,"Estimated",0.11311927868904387,"Estimated"
+2024,258,"French Polynesia",460,"Estimated",4.07952248548645E-06,"Estimated"
+2024,270,"Gambia",2329,"Estimated",2.0654799714560743E-05,"Estimated"
+2024,2711,"BRICS",5817772146,,51.595070184877734,
+2024,276,"Germany",19162063,"Estimated",0.1699392758191477,"Estimated"
+2024,288,"Ghana",519838,"Estimated",0.004610197412631098,"Estimated"
+2024,300,"Greece",11350032,"Estimated",0.10065806685867551,"Estimated"
+2024,308,"Grenada",180159,"Estimated",0.0015977449814407682,"Estimated"
+2024,324,"Guinea",1833,"Estimated",1.6256010251949265E-05,"Estimated"
+2024,328,"Guyana",1198,"Estimated",1.0624495516549493E-05,"Estimated"
+2024,344,"China, Hong Kong SAR",53207898,"Estimated",0.4718756876010206,"Estimated"
+2024,348,"Hungary",12941,"Estimated",0.00011476760974930467,"Estimated"
+2024,352,"Iceland",7290,"Estimated",6.465156286781787E-05,"Estimated"
+2024,356,"India",599041519,"Estimated",5.31261597065317,"Estimated"
+2024,360,"Indonesia",7793667,"Estimated",0.06911834732802984,"Estimated"
+2024,368,"Iraq",318,"Estimated",2.8201916312710674E-06,"Estimated"
+2024,372,"Ireland",43124,"Estimated",0.0003824463644872123,"Estimated"
+2024,376,"Israel",3843965,"Estimated",0.03409030793678896,"Estimated"
+2024,380,"Italy",43870648,"Estimated",0.3890680325410025,"Estimated"
+2024,384,"Cote d'Ivoire",1680160,"Estimated",0.014900544563510683,"Estimated"
+2024,3905,"OECD (Organisation for Economic Cooperation and Development)",2928216806,,25.968970222731112,
+2024,3911,"GSTP Sao Paulo Round signatories",657996429,,5.83545919016367,
+2024,3912,"GSTP Sao Paulo Round ratifying participants",601742929,,5.336573498560818,
+2024,3913,"MERCOSUR (Southern Common Market)",1283048,,0.011378746012953083,
+2024,3916,"G20 (Group of Twenty)",5216549101,,46.26310729168179,
+2024,3919,"G-77 (Group of 77)",8260093543,,73.25486378454333,
+2024,392,"Japan",5596934,"Estimated",0.04963656109300787,"Estimated"
+2024,398,"Kazakhstan",496151,"Estimated",0.0044001286102099725,"Estimated"
+2024,400,"Jordan",985982,"Estimated",0.008744208128880219,"Estimated"
+2024,404,"Kenya",40472361,"Estimated",0.35893023204396707,"Estimated"
+2024,410,"Republic of Korea",15054082,"Estimated",0.13350753482034092,"Estimated"
+2024,414,"Kuwait",16740315,"Estimated",0.14846193794918716,"Estimated"
+2024,417,"Kyrgyzstan",91098,"Estimated",0.0008079050856148796,"Estimated"
+2024,426,"Lesotho",7860451,"Estimated",0.06971062304470532,"Estimated"
+2024,430,"Liberia",803,"Estimated",7.121427295316563E-06,"Estimated"
+2024,434,"Libya",3020858,"Estimated",0.026790561166220923,"Estimated"
+2024,440,"Lithuania",680,"Estimated",6.030598456806056E-06,"Estimated"
+2024,442,"Luxembourg",3969709,"Estimated",0.035205472013778105,"Estimated"
+2024,446,"China, Macao SAR",2001,"Estimated",1.7745922811866056E-05,"Estimated"
+2024,450,"Madagascar",768176,"Estimated",0.006812589706110954,"Estimated"
+2024,454,"Malawi",126812164,"Estimated",1.1246371184156418,"Estimated"
+2024,458,"Malaysia",2701410,"Estimated",0.02395752790764772,"Estimated"
+2024,462,"Maldives",1503,"Estimated",1.3329396294969858E-05,"Estimated"
+2024,466,"Mali",137942,"Estimated",0.0012233423710716778,"Estimated"
+2024,470,"Malta",202,"Estimated",1.7914424827570934E-06,"Estimated"
+2024,478,"Mauritania",76,"Estimated",6.740080628195004E-07,"Estimated"
+2024,480,"Mauritius",11440316,"Estimated",0.10145875296319652,"Estimated"
+2024,484,"Mexico",561403,"Estimated",0.0049788177433033685,"Estimated"
+2024,498,"Republic of Moldova",60336,"Estimated",0.0005350914536615444,"Estimated"
+2024,499,"Montenegro",24547,"Estimated",0.00021769573576355626,"Estimated"
+2024,504,"Morocco",278013,"Estimated",0.0024655658364294442,"Estimated"
+2024,508,"Mozambique",37834762,"Estimated",0.3355386137218006,"Estimated"
+2024,5100,"Africa",2531610440,,22.45165590102662,
+2024,512,"Oman",40221,"Estimated",0.00035670103019293584,"Estimated"
+2024,516,"Namibia",208613326,"Estimated",1.8500929438893805,"Estimated"
+2024,5200,"Americas",270225967,,2.3965063229104766,
+2024,524,"Nepal",518,"Estimated",4.593897059743437E-06,"Estimated"
+2024,528,"Netherlands (Kingdom of the)",27061508,"Estimated",0.23999571821124227,"Estimated"
+2024,530,"Netherlands Antilles",,,,
+2024,5300,"Asia",5832132436,,51.72242480651492,
+2024,5400,"Europe",2640357922,,23.416085896807125,
+2024,5500,"Oceania",1502741,,0.013327099346439986,
+2024,554,"New Zealand",16672,"Estimated",0.00014785608451745673,"Estimated"
+2024,562,"Niger",349,"Estimated",3.0951159726842846E-06,"Estimated"
+2024,566,"Nigeria",899816,"Estimated",0.007980042619131468,"Estimated"
+2024,586,"Pakistan",41335362,"Estimated",0.3665837798363525,"Estimated"
+2024,600,"Paraguay",551989,"Estimated",0.004895329428785174,"Estimated"
+2024,604,"Peru",54244,"Estimated",0.0004810643863102761,"Estimated"
+2024,608,"Philippines",2305238,"Estimated",0.02044406577260394,"Estimated"
+2024,616,"Poland",2067210,"Estimated",0.018333107993961834,"Estimated"
+2024,620,"Portugal",246667,"Estimated",0.0021875729846249697,"Estimated"
+2024,634,"Qatar",182291,"Estimated",0.0016166526813082836,"Estimated"
+2024,642,"Romania",941619,"Estimated",0.008350773659263622,"Estimated"
+2024,643,"Russian Federation",1149793,"Estimated",0.010196970428597655,"Estimated"
+2024,646,"Rwanda",20894843,"Estimated",0.18530648228088945,"Estimated"
+2024,682,"Saudi Arabia",48739529,"Estimated",0.43224783584243237,"Estimated"
+2024,686,"Senegal",28189,"Estimated",0.00024999491161603816,"Estimated"
+2024,688,"Serbia",36862,"Estimated",0.00032691164752174243,"Estimated"
+2024,690,"Seychelles",398791,"Estimated",0.003536688807629624,"Estimated"
+2024,702,"Singapore",135023674,"Estimated",1.1974611177304175,"Estimated"
+2024,703,"Slovakia",251818,"Estimated",0.0022332547679352753,"Estimated"
+2024,704,"Viet Nam",13885560,"Estimated",0.12314446574689397,"Estimated"
+2024,706,"Somalia",155,"Estimated",1.3746217070660864E-06,"Estimated"
+2024,710,"South Africa",367104489,"Estimated",3.255676124779376,"Estimated"
+2024,716,"Zimbabwe",353303184,"Estimated",3.1332788767868616,"Estimated"
+2024,724,"Spain",19545577,"Estimated",0.17334048013762346,"Estimated"
+2024,736,"Sudan (...2011)",,,,
+2024,748,"Eswatini",559985,"Estimated",0.004966242171815499,"Estimated"
+2024,752,"Sweden",374083,"Estimated",0.003317565238996147,"Estimated"
+2024,756,"Switzerland",2418507115,"Estimated",21.448595993372745,"Estimated"
+2024,764,"Thailand",43534566,"Estimated",0.3860874802019432,"Estimated"
+2024,768,"Togo",172114,"Estimated",0.001526397680580467,"Estimated"
+2024,784,"United Arab Emirates",995925673,"Estimated",8.83239386277549,"Estimated"
+2024,788,"Tunisia",3683907,"Estimated",0.03267082921943681,"Estimated"
+2024,792,"Turkiye",5934288,"Estimated",0.0526283941985922,"Estimated"
+2024,800,"Uganda",25943480,"Estimated",0.23008045654732173,"Estimated"
+2024,804,"Ukraine",2177533,"Estimated",0.01931151051388862,"Estimated"
+2024,807,"North Macedonia",15691,"Estimated",0.00013915605939079977,"Estimated"
+2024,818,"Egypt",31844690,"Estimated",0.2824154976050989,"Estimated"
+2024,826,"United Kingdom",6176851,"Estimated",0.05477957074782492,"Estimated"
+2024,834,"United Republic of Tanzania",172863488,"Estimated",1.5330445352513413,"Estimated"
+2024,840,"United States of America",100277983,"Estimated",0.8893180140167999,"Estimated"
+2024,854,"Burkina Faso",141050,"Estimated",0.0012509057534301387,"Estimated"
+2024,860,"Uzbekistan",2864,"Estimated",2.5399461735724334E-05,"Estimated"
+2024,891,"Serbia and Montenegro",,,,
+2024,960,"Indonesia (...2002)",,,,
+2024,3910,"GSTP (Global System of Trade Preferences) participants",1470777571,,13.04363080879053,
+2024,728,"South Sudan",181280,"Estimated",0.0016076866003673558,"Estimated"
+2024,729,"Sudan",647564,"Estimated",0.005742938910416408,"Estimated"
+2024,1614,"LDCs: Africa",1381276163,,12.249885142662928,
+2024,5702,"Northern America and Europe",2907889227,,25.788694536631112,
+2024,5703,"Central and Southern Asia",642922806,,5.701778355454441,
+2024,5704,"Eastern and South-Eastern Asia",4114816950,,36.49236580692559,
+2024,5705,"Western Asia and Northern Africa",1113868695,,9.87837475463467,
+2024,5110,"Northern Africa",39476015,,0.35009411049978345,
+2024,5120,"Sub-Saharan Africa",2492134425,,22.101561790526837,
+2024,5210,"Northern America",267531305,,2.372608639823986,
+2024,5220,"Latin America and the Caribbean",2694662,,0.02389768308649106,
+2024,5310,"Central Asia",590113,,0.005233433157560577,
+2024,5320,"Southern Asia",642332693,,5.69654492229688,
+2024,5330,"Eastern Asia",3909051569,,34.66752994056866,
+2024,5340,"Western Asia",1074392680,,9.528280644134886,
+2024,5350,"South-eastern Asia",205765381,,1.8248358663569269,
+2024,5600,"Asia and Oceania",5833635177,,51.73575190586136,
+2024,1400,"Developing economies",8341983525,,73.98110731259786,
+2024,1500,"Developed economies",2933845981,,26.01889271400772,
+2024,5121,"Eastern Africa",805927064,,7.1473860418479935,
+2024,5122,"Middle Africa",982194924,,8.710622342584031,
+2024,5123,"Southern Africa",700426923,,6.2117551778664915,
+2024,5124,"Western Africa",3585514,,0.0317982282283184,
+2024,5221,"Caribbean",305717,,0.002711259512381437,
+2024,5222,"Central America",584957,,0.005187707031614559,
+2024,5223,"South America",1803988,,0.015998716542495066,
+2024,5410,"Eastern Europe",14612119,,0.12958797395892124,
+2024,5420,"Northern Europe",39284160,,0.34839263922488556,
+2024,5430,"Southern Europe",75243662,,0.6673004587377007,
+2024,5440,"Western Europe",2511217981,,22.27080482488562,
+2024,1640,"SIDS (Small island developing States) (UN-OHRLLS)",147212167,,1.305555098725405,
+2024,3412,"European Union (2020 …)",211686153,,1.877344393542663,
+2024,1530,"Developed economies: Asia",24494981,,0.21723440385013776,
+2024,1430,"Developing economies: Asia",5807637455,,51.50519040266478,
+2024,1550,"Developed economies: Oceania",1461773,,0.012963773526471704,
+2024,1450,"Developing economies: Oceania",40968,,0.0003633258199682802,
+2024,1410,"Developing economies: Africa",2531610440,,22.45165590102662,
+2024,1420,"Developing economies: Americas",2694662,,0.02389768308649106,
+2024,1520,"Developed economies: Americas",267531305,,2.372608639823986,
+2024,1540,"Developed economies: Europe",2640357922,,23.416085896807125,
+2024,5706,"Europe, Northern America, Australia and New Zealand",2909351000,,25.80165831015758,
+2024,1641,"SIDS: Atlantic and Indian Ocean",146864284,,1.3024698888975388,
+2024,1642,"SIDS: Caribbean",306915,,0.0027218840078979865,
+2024,1643,"SIDS: Pacific",40968,,0.0003633258199682802,
+2024,578,"Norway",380358,"Estimated",0.003373215246814468,"Estimated"
+2024,1411,"Developing economies: Northern Africa",39476015,,0.35009411049978345,
+2024,1412,"Developing economies: Sub-Saharan Africa",2492134425,,22.101561790526837,
+2024,1431,"Developing economies: Central Asia",590113,,0.005233433157560577,
+2024,1432,"Developing economies: Southern Asia",642332693,,5.69654492229688,
+2024,1433,"Developing economies: Eastern Asia",3888400553,,34.48438584465532,
+2024,1434,"Developing economies: Western Asia",1070548715,,9.494190336198098,
+2024,1435,"Developing economies: South-eastern Asia",205765381,,1.8248358663569269,
+2024,5510,"Oceania excluding Australia and New Zealand",40968,,0.0003633258199682802,
+2024,5520,"Australia and New Zealand",1461773,,0.012963773526471704,
